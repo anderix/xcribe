@@ -1,4 +1,8 @@
 <?php
+// templates/layout.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Shared chrome. xcribe's management UI is branded with Axe, the same way the
 // browse drop-in is: it pulls Axe's stylesheets (and the site's own brand.css)
 // from the root deployment, so it tracks the host site's palette and Axe's

@@ -1,4 +1,8 @@
 <?php
+// index.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // xcribe front controller. One entry point; ?page= selects a template. Mirrors
 // the campfire shape: CSRF on every POST, flash messages, install-on-empty, and
 // a thin SessionAuth gate. Page content itself is public — only this management

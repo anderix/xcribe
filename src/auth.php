@@ -1,4 +1,8 @@
 <?php
+// src/auth.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Scribe authentication. A trimmed, local-password-only descendant of the
 // campfire / Xinglet auth scheme — no Microsoft provider, no email. Passwords
 // are bcrypt via password_hash(); the session cookie is the whole token story.

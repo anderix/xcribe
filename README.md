@@ -33,7 +33,7 @@ php -S localhost:8000 -t xcribe/
 
 ## Adding a scribe
 
-The owner opens **Scribes**, enters a name and username, and clicks **Add scribe**. xcribe generates a friendly one-time password (for example `mint-otter-sail-94`) and shows it once — the owner reads it off to the new scribe. On first sign-in the scribe is required to set a password only they know.
+The owner opens **Scribes**, enters a name and username, and clicks **Add scribe**. xcribe generates a friendly one-time password (for example `mint-otter-cedar-finch-94`) and shows it once — the owner reads it off to the new scribe. On first sign-in the scribe is required to set a password only they know.
 
 To remove someone, the owner clicks **Remove** next to their name. The last owner can't be removed.
 

@@ -1,4 +1,8 @@
 <?php
+// templates/pages/history.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Every save is kept. A scribe can read an earlier version and restore it;
 // restoring writes that text back as a new save, so nothing is ever lost.
 $slug = $_GET['slug'] ?? '';

@@ -1,4 +1,8 @@
 <?php
+// templates/pages/edit.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // The write surface: a plain Markdown textarea. Saving writes the .md file and
 // snapshots a revision. Markdown is content, so there is nothing to police here
 // — what a scribe types is what the page becomes.

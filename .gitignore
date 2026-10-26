@@ -1,6 +1,3 @@
-# Internal kickoff / design notes — not for the public repo.
-KICKOFF.md
-
 # Per-install state, never committed.
 db/xcribe.db
 db/xcribe.db-wal

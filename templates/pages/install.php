@@ -1,4 +1,8 @@
 <?php
+// templates/pages/install.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // First-run setup: create the owner account. Reachable only while no scribe exists.
 if ($scribeCount > 0) {
     redirect('page=login');

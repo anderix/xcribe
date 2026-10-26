@@ -1,4 +1,8 @@
 <?php
+// templates/pages/change-password.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Forced on first login for a scribe the owner created with a temp password,
 // and reachable any time a logged-in scribe wants to change their own.
 $me = $auth->currentScribe();

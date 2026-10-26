@@ -1,4 +1,8 @@
 <?php
+// templates/pages/page-new.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Create a page. Any scribe may add one. The slug becomes the filename and the
 // public address, so it is validated strictly; left blank, it is derived from
 // the title.

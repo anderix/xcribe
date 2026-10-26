@@ -1,4 +1,8 @@
 <?php
+// templates/pages/dashboard.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // The hub: every page a scribe can edit, plus owner-only page removal.
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'delete-page') {
     $auth->requireOwner();

@@ -1,4 +1,8 @@
 <?php
+// src/pages.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Page model. A page is a row in the pages table plus a file at
 // pages/<slug>.md. The file is the published artifact the Axe viewer renders;
 // the table tracks title and ordering, and revisions records every save.

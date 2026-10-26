@@ -1,4 +1,8 @@
 <?php
+// templates/pages/login.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 if ($auth->isLoggedIn()) {
     redirect('page=dashboard');
 }

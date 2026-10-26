@@ -1,4 +1,8 @@
 <?php
+// src/db.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Database access. Mirrors the campfire pattern: one lazily-opened PDO handle,
 // schema applied on first creation, plus tiny settings helpers.
 

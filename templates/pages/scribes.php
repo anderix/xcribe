@@ -1,4 +1,8 @@
 <?php
+// templates/pages/scribes.php
+// Author: David M. Anderson
+// Built with AI assistance (Claude, Anthropic)
+//
 // Owner-only. Add a scribe and the system shows a one-time temporary password
 // to hand off; remove a scribe with a confirm. The last owner can't be removed.
 $auth->requireOwner();
