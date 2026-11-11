@@ -22,7 +22,7 @@ public/css/          The management-screen styling (the admin UI, not the pages)
 
 ## Setup
 
-Drop the directory onto a PHP host (PHP 8+, the SQLite extension, which is standard) and serve it. The first visit shows a one-time setup screen: name the site and create the owner account. From there the owner creates pages and adds scribes.
+Drop the directory onto a PHP host (PHP 8+, the SQLite extension, which is standard) and serve it. The first visit shows a one-time setup screen: name the site and create the owner account. From there the owner adds scribes. Any scribe can create and edit pages; only an owner can delete one or manage scribes.
 
 xcribe expects Axe to be deployed at the site root as `/axe/`, the usual convention; that is where it sends pages to be rendered. If your install lives somewhere other than `/xcribe`, or your Axe is elsewhere, set `WEB_BASE` and `AXE_VIEW` in `config.php`.
 
@@ -39,4 +39,8 @@ To remove someone, the owner clicks **Remove** next to their name. The last owne
 
 ## Versions and undo
 
-Every save is kept. A page's **History** lists each saved version, who saved it, and when; any earlier version can be viewed and restored. Restoring writes that text back as a new save, so nothing is ever lost — the safety net a non-technical editor needs.
+Every save is kept. A page's **History** lists each saved version, who saved it, and when; any earlier version can be viewed and restored. Restoring writes that text back as a new save, so restoring never discards a version.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

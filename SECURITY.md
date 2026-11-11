@@ -2,17 +2,25 @@
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately through GitHub Security Advisories at https://github.com/anderix/xcribe/security/advisories/new. If you would rather not use GitHub, email david.anderson@excelano.com instead. I aim to respond within seven days.
+Please report suspected vulnerabilities privately, using the **Report a vulnerability** button on the Security tab of this repository. If that button is not there, or you would rather not go through GitHub, email david.anderson@excelano.com instead. I aim to respond within seven days.
 
 Please do not open public issues for security problems.
 
 ## Supported versions
 
-xcribe is built from source and self-hosted by each operator. Security fixes ship through `main`; pull and redeploy to apply them. There are no maintained release branches.
+This repository has no releases; it is supported at its default branch. A fix ships through `main`; pull and redeploy to apply it.
+
+## What xcribe can access
+
+xcribe makes no outbound network connections. It reads and writes the Markdown files in `pages/` and its SQLite database in `DATA_DIR`, which is `db/` unless a `config.local.php` beside `config.php` defines it elsewhere.
+
+## What xcribe stores
+
+The pages themselves, as `pages/<slug>.md`. The database holds the scribe accounts (name, username, a bcrypt password hash and whether the account is an owner), the page index, every saved version of every page with the scribe who saved it, and the site name. Sessions are PHP sessions in the host's session directory, and the browser holds only the session cookie.
 
 ## Security model — read this before deploying
 
-xcribe has two surfaces with very different exposure, and it is worth being precise about each.
+xcribe has two surfaces with very different exposure.
 
 **The pages are public.** Files in `pages/` are served as ordinary static Markdown so the Axe viewer can fetch and render them. Anyone who can reach the site can read them. The password protects *editing*, not *reading* — do not put anything in an xcribe page that you would not publish.
 
