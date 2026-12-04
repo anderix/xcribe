@@ -2,13 +2,13 @@
 
 A drop-in that lets a few non-technical people edit a handful of Markdown pages in the browser. You plant it beside your static pages, give two to four people a username and password, and they can change the page text themselves — no editor to install, no Git, no deploy step. The pages they write are public; the password only gates editing.
 
-xcribe is the prose counterpart to a directory browser like [browse](https://github.com/anderix/browse): the same "drop a folder on the site and point it at [Axe](https://github.com/excelano/axe)" shape, except here the tool also *writes* the files. Editing is content-only, because Markdown is content — there is no code surface for a scribe to break.
+xcribe is the prose counterpart to a directory browser like [browse](https://github.com/anderix/browse): the same "drop a folder on the site and point it at [Axe](https://github.com/excelano/axe)" shape, except here the tool also *writes* the files. Editing is content-only, because Markdown is content. There is no code surface for a scribe to break.
 
 The people you grant access to are **scribes**. The first account, created at setup, is the **owner**; the owner adds and removes scribes.
 
 ## How it works
 
-A scribe signs in and sees a list of pages. Each page is a real Markdown file on disk at `pages/<slug>.md`. Editing a page is a plain textarea; saving writes the file and snapshots a version into a small SQLite database, so any earlier version can be restored. Reading a page is not handled by xcribe at all — it links out to the Axe viewer at `/axe/view/?url=…`, which fetches and renders the file under Axe's own sanitizer. xcribe never renders page content itself, so it carries no document-parsing attack surface.
+A scribe signs in and sees a list of pages. Each page is a real Markdown file on disk at `pages/<slug>.md`. Editing a page is a plain textarea; saving writes the file and snapshots a version into a small SQLite database, so any earlier version can be restored. Reading a page is not handled by xcribe at all: it links out to the Axe viewer at `/axe/view/?url=…`, which fetches and renders the file under Axe's own sanitizer. xcribe never renders page content itself, so it carries no document-parsing attack surface.
 
 ```
 config.php           The one file you edit: where xcribe lives and where Axe is.
@@ -33,7 +33,7 @@ php -S localhost:8000 -t xcribe/
 
 ## Adding a scribe
 
-The owner opens **Scribes**, enters a name and username, and clicks **Add scribe**. xcribe generates a friendly one-time password (for example `mint-otter-cedar-finch-94`) and shows it once — the owner reads it off to the new scribe. On first sign-in the scribe is required to set a password only they know.
+The owner opens **Scribes**, enters a name and username, and clicks **Add scribe**. xcribe generates a friendly one-time password (for example `mint-otter-cedar-finch-94`) and shows it once, and the owner reads it off to the new scribe. On first sign-in the scribe is required to set a password only they know.
 
 To remove someone, the owner clicks **Remove** next to their name. The last owner can't be removed.
 
